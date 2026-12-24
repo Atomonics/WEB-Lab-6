@@ -1,0 +1,21 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f2f5fa;color:#152e47;font:16px/1.5 system-ui,sans-serif}
+header{background:#153653;color:white}
+main,nav{width:min(94%,980px);margin:auto;padding:17px 0}
+nav,.row,form{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;padding:4px}
+nav a:hover{text-decoration:underline}
+section,article,dialog{background:white;border:1px solid #dfe6ee;border-radius:17px;padding:20px;margin:12px 0;overflow-wrap:anywhere}
+dialog{margin:auto;max-width:min(92%,520px);color:inherit}
+dialog::backdrop{background:#10264199}
+h1,h2,h3,p{margin:0 0 12px;line-height:1.35}
+h1{font-size:clamp(26px,5vw,36px)}h2{font-size:21px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,274px),1fr));gap:14px}
+.grid>*{margin:0}
+button,.btn,input,select,textarea{font:inherit;padding:10px 15px;border-radius:10px;border:1px solid #b5c6db;max-width:100%;min-width:0}
+button,.btn{background:#175cc5;color:white;cursor:pointer;border:none;display:inline-block;text-decoration:none}
+button:hover,.btn:hover,[aria-selected=true],button.current{background:#12375a}
+button:disabled{opacity:.55;cursor:default}
+a{color:#174c95}output{font-weight:bold;display:block;margin:10px 0}
+[hidden]{display:none!important}
+@media(max-width:550px){nav{gap:5px;font-size:14px}section,article{padding:14px}button,.btn{padding:10px 12px}}
